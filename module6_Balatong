@@ -1,0 +1,5 @@
+personal-portfolio/
+├── index.html       (Home / About Me)
+├── projects.html    (Projects / Portfolio)
+├── contact.html     (Contact / Resume)
+└── style.css        (External CSS)
